@@ -1,0 +1,26 @@
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:       SeriousDlqin2yrs   No. Observations:                96000
+Model:                            GLM   Df Residuals:                    95989
+Model Family:                Binomial   Df Model:                           10
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -21645.
+Date:                Sun, 07 Sep 2025   Deviance:                       43291.
+Time:                        12:48:05   Pearson chi2:                 3.19e+05
+No. Iterations:                     7   Pseudo R-squ. (CS):            0.03907
+Covariance Type:            nonrobust                                         
+========================================================================================================
+                                           coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------
+const                                   -2.8551      0.015   -187.476      0.000      -2.885      -2.825
+RevolvingUtilizationOfUnsecuredLines     0.0013      0.015      0.089      0.929      -0.028       0.031
+age                                     -0.3940      0.015    -25.973      0.000      -0.424      -0.364
+NumberOfTime30-59DaysPastDueNotWorse     2.0802      0.059     35.061      0.000       1.964       2.197
+DebtRatio                               -0.1201      0.032     -3.749      0.000      -0.183      -0.057
+MonthlyIncome                           -0.5273      0.050    -10.577      0.000      -0.625      -0.430
+NumberOfOpenCreditLinesAndLoans         -0.0541      0.016     -3.317      0.001      -0.086      -0.022
+NumberOfTimes90DaysLate                  1.9920      0.081     24.636      0.000       1.833       2.150
+NumberRealEstateLoansOrLines             0.0967      0.015      6.527      0.000       0.068       0.126
+NumberOfTime60-89DaysPastDueNotWorse    -3.9096      0.094    -41.724      0.000      -4.093      -3.726
+NumberOfDependents                       0.1112      0.013      8.876      0.000       0.087       0.136
+========================================================================================================

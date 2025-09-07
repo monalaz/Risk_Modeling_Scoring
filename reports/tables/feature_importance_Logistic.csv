@@ -1,0 +1,11 @@
+feature,coef
+RevolvingUtilizationOfUnsecuredLines,0.7408040528518848
+NumberOfTimes90DaysLate,0.6073888890626534
+NumberOfTime30-59DaysPastDueNotWorse,0.47726925663009445
+NumberOfTime60-89DaysPastDueNotWorse,0.4191237361867308
+age,-0.2742614812796322
+MonthlyIncome,-0.23172843393389045
+NumberOfOpenCreditLinesAndLoans,0.1555101928168749
+NumberRealEstateLoansOrLines,0.14067342210626657
+DebtRatio,-0.09920546261268312
+NumberOfDependents,0.0245703345577591

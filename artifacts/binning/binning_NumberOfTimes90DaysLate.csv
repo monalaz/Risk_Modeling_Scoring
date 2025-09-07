@@ -1,0 +1,2 @@
+bin_low,bin_high,count,good,bad,dist_good,dist_bad,woe,iv
+-inf,inf,96000,89583,6417,1.0,1.0,0.0,0.0
